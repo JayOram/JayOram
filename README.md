@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Head of Dev at ActionRocket
 ---------------------------
 
-I manage the code and solutions team for the Digital CRM Agency [ActionRocket](https://actionrocket.co). I specialise in developing complex interactive HTML/CSS Emails and email adjacent tools, such as personalised image generators, countdown timers and much more. Currently coding a SaaS app with Javascript - watch this space.
+I manage the code and solutions team for the Digital CRM Agency [ActionRocket](https://actionrocket.co). I specialise in developing complex interactive HTML/CSS Emails and email adjacent tools, such as personalised image generators, countdown timers and much more. Currently building an accessibility focused app and framework, a new website for a passion project and some other bits 'n' pieces.
 
 * 🌍  I'm based in London
 * ✉️  You can contact me at [oram.jay@gmail.com](mailto:oram.jay@gmail.com)
